@@ -854,48 +854,7 @@ body.light #theme-toggle {
     box-shadow:0 0 20px #00bfff;
 
 }
-/* =========================
-   SOCIAL LINKS
-========================= */
 
-
-.socials{
-
-    margin-top:35px;
-
-    display:flex;
-
-    gap:20px;
-
-}
-
-
-.socials a{
-
-    text-decoration:none;
-
-    color:#bfc6d1;
-
-    border:1px solid rgba(255,255,255,.2);
-
-    padding:10px 20px;
-
-    border-radius:30px;
-
-    transition:.3s;
-
-}
-
-
-.socials a:hover{
-
-    color:white;
-
-    border-color:#00bfff;
-
-    box-shadow:0 0 20px #00bfff;
-
-}
 /* =========================
    SOCIAL LINKS
 ========================= */
@@ -1123,5 +1082,173 @@ header{
 .hamburger.active span:nth-child(3){
 
     transform:rotate(-45deg) translate(6px,-6px);
+
+}
+/* Quick Info Cards */
+
+.quick-info{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+    flex-wrap:wrap;
+
+}
+
+
+.info-card{
+
+    width:250px;
+    padding:20px;
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    transition:0.3s;
+
+}
+
+
+.info-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+.info-card h3{
+
+    margin-bottom:10px;
+
+}
+
+
+.info-card p{
+
+    font-size:14px;
+    line-height:1.6;
+
+}
+
+/* Improved Mobile Responsive Layout */
+
+@media(max-width:768px){
+
+    .quick-info{
+
+        flex-direction:column;
+        align-items:center;
+        width:100%;
+
+    }
+
+
+    .info-card{
+
+        width:85%;
+        text-align:center;
+
+    }
+
+
+    .hero-text{
+
+        padding:0 20px;
+
+    }
+
+
+    .buttons a{
+
+        width:100%;
+        text-align:center;
+
+    }
+
+
+    .socials{
+
+        justify-content:center;
+        flex-wrap:wrap;
+
+    }
+
+
+    .role-badge{
+
+        font-size:12px;
+        padding:7px 12px;
+
+    }
+
+}
+/*Social Text*/
+
+.socials a{
+
+    color:white;
+    font-size:16px;
+    opacity:1;
+    visibility:visible;
+
+}/* Light Mode Social Links */
+
+body.light .socials a{
+
+    color:#222;
+
+    border-color:rgba(0,0,0,0.2);
+
+}/* Light Mode Contact Fix */
+
+body.light .contact h1,
+body.light .contact p,
+body.light .contact label{
+
+    color:#222;
+
+}
+
+
+body.light #contact-form input,
+body.light #contact-form textarea{
+
+    color:#222;
+
+    background:rgba(0,0,0,0.08);
+
+}
+
+
+body.light #contact-form input::placeholder,
+body.light #contact-form textarea::placeholder{
+
+    color:#555;
+
+}
+
+
+body.light #contact-form button{
+
+    color:white;
+
+}
+/* Light Mode Links */
+
+body.light a{
+
+    color:#222;
+
+}
+
+
+body.light .contact a{
+
+    color:#0066cc;
 
 }
